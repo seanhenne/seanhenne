@@ -8,7 +8,7 @@ Sarasota, Florida. I run two small businesses and build the software that keeps 
 
 I build and run both with a team of about 20 Grok Bot assistants. Each one has its own job: scheduling, the website, social media, intake and compliance, finance, and more. Routines and triggers automate the work, and an approval lock means no outgoing message goes out without my sign-off.
 
-That automation covers every contact channel for both businesses: Facebook business pages and groups, Nextdoor, and X; three Gmail inboxes; Google Calendars and Cal.com bookings; website intake forms; Stripe payments; a Google Sheets CRM; and Canva for creative. The bots watch, sort, draft replies and posts, schedule, and log, and every outgoing message waits for my approval.
+That automation covers every contact channel for both businesses: Facebook business pages and groups, Nextdoor, and X; three Gmail inboxes; Google Calendars and Cal.com bookings; website intake forms; Stripe payments; and Canva for creative. The bots watch, sort, draft replies and posts, schedule, and log, and every outgoing message waits for my approval. They update a Google Sheets CRM from intake forms and bookings.
 
 ## Featured projects
 
